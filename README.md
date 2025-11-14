@@ -140,7 +140,7 @@ Documentação completa disponível em `docs/`:
 - Sem autenticação/autorização (apropriado para take-home)
 - Sem rate limiting
 - Rules/Alerts não são avaliadas (Outcome 2 - endpoint retorna vazio)
-- Health checks básicos (não verificam conexões com DBs)
+- Health checks verificam conexões com MongoDB e PostgreSQL quando configurados
 
 ### Licença
 Uso livre para finalidade do desafio/avaliação.

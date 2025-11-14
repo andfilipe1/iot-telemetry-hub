@@ -207,8 +207,8 @@ Client → API → Repository → MongoDB/PostgreSQL → Response
 
 ### Health Checks
 
-- Endpoint `/health` básico
-- Pode ser estendido para verificar DBs
+- Endpoint `/health` verifica conectividade com MongoDB e PostgreSQL quando configurados
+- Retorna status detalhado de cada check (mongodb, postgresql)
 
 ### Métricas (Futuro)
 
@@ -235,12 +235,12 @@ Client → API → Repository → MongoDB/PostgreSQL → Response
 2. Sem rate limiting
 3. Rules/Alerts não avaliadas (Outcome 2)
 4. Sem cache (pode ser adicionado)
-5. Health checks básicos (não verificam DBs)
+5. Health checks verificam DBs quando configurados (podem ser melhorados com métricas de latência)
 
 ## Próximos Passos
 
 1. Security: Autenticação básica
-2. Observability: Métricas e health checks robustos
+2. Observability: Métricas Prometheus/OpenTelemetry e health checks mais robustos (latência, performance)
 3. Cache: Redis para agregados
 4. Batch Processing: Rollups diários
 5. Data Retention: TTL no MongoDB

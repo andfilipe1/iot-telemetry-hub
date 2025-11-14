@@ -41,7 +41,7 @@
 - [x] **API conectada aos repositórios reais** (MongoDB/PostgreSQL) quando connection strings estão configuradas
 - [x] Fallback para repositórios InMemory quando não configurado
 - [x] Repositórios Postgres para Devices e Alerts implementados
-- [x] Health checks básicos (podem ser estendidos para verificar DBs)
+- [x] Health checks verificam conexões com MongoDB e PostgreSQL quando configurados
 
 ### Seeds
 - [x] Seeds implementados (5 dispositivos de exemplo)
@@ -62,7 +62,7 @@
 - [x] Logs básicos no Worker e API
 - [ ] Logs estruturados avançados (Serilog opcional)
 - [ ] Métricas não expostas (Prometheus/OpenTelemetry)
-- [ ] Health checks não verificam conexões com DBs
+- [x] Health checks verificam conexões com MongoDB e PostgreSQL quando configurados
 
 ### Security
 - [ ] Sem autenticação/autorização (apropriado para take-home)
@@ -88,18 +88,19 @@
 ### ✅ Completo (Requisitos Críticos)
 1. ✅ **API conectada aos repositórios reais** (MongoDB/PostgreSQL)
 2. ✅ **Seeds implementados** (devices iniciais)
-3. ✅ **Documentação completa** (architecture.md, decisions.md, runbook.md, api-contract.md)
+3. ✅ **Documentação completa** (architecture.md, decisions.md, runbook.md, api-contract.md, ai-usage.md)
+4. ✅ **Health checks** verificam conectividade com MongoDB e PostgreSQL
 
 ### ⚠️ Melhorias (Opcional)
-4. Health checks robustos (verificar conexões com DBs)
 5. Security básico (autenticação)
 6. Logs estruturados avançados (Serilog)
 7. Métricas (Prometheus/OpenTelemetry)
+8. Health checks mais robustos (verificar latência, métricas de performance)
 
 ### ❌ Não Implementado (Stretch/Outcome 1)
-8. Rules & Alerts (Outcome 1)
-9. Rate limiting
-10. Cache (Redis)
+9. Rules & Alerts (Outcome 1)
+10. Rate limiting
+11. Cache (Redis)
 
 ## Conclusão
 

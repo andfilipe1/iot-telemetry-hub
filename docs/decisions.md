@@ -130,7 +130,7 @@
 ## Observabilidade
 
 - **Logs:** Estruturados via ILogger do .NET (pode ser substituído por Serilog)
-- **Health Checks:** Endpoint `/health` básico (pode ser estendido para verificar DBs)
+- **Health Checks:** Endpoint `/health` verifica conectividade com MongoDB e PostgreSQL quando configurados
 - **Métricas:** Não implementadas (opcional para produção)
 
 ## Limitações Conhecidas
@@ -144,7 +144,7 @@
 ## Próximos Passos (Roadmap)
 
 1. **Security:** Adicionar autenticação básica (API keys ou JWT)
-2. **Health Checks:** Verificar conexões com MongoDB e PostgreSQL
+2. **Health Checks:** Melhorar health checks (verificar latência, métricas de performance)
 3. **Métricas:** Expor métricas Prometheus/OpenTelemetry
 4. **Cache:** Redis para agregados frequentemente consultados
 5. **Rules/Alerts:** Implementar avaliação de regras (se Outcome 1 for necessário)
